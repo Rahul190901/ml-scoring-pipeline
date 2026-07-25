@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+mlruns/
+mlartifacts/
+artifacts/
+models/
+*.pkl
+*.joblib
+.pytest_cache/
+.DS_Store
+mlflow.db
+mlflow.db-journal
+scored.csv
